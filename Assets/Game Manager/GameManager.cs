@@ -48,6 +48,7 @@ public class GameManager : MonoBehaviour
     public void AddCoins(int amount)
     {
         Coins += amount;
+        Debug.Log($"Total coins: {Coins}");
         //OnCoinsChanged?.Invoke(Coins);
     }
 

@@ -13,6 +13,7 @@ public abstract class Collectible : MonoBehaviour
     {
         if (isCollected || !other.CompareTag("Player")) return;
         isCollected = true;
+        Debug.Log($"coin collected + {data.value}");
 
         OnCollect();
 
